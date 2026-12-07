@@ -11,7 +11,20 @@ footer{text-align:center;padding:24px;color:#b9c1d9}
 
 *{box-sizing:border-box}main a{overflow-wrap:anywhere}nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.65rem}nav a{padding:.35rem .65rem;background:#202640;border-radius:.4rem}section section{background:none;padding:0;margin:1.75rem 0}main>div+div{margin-top:3rem}section:target{outline:2px solid #65f2cd}@media(max-width:540px){main{padding:1rem}main>div>section{padding:1rem}}
 .language-switch{gap:.55rem}.language-switch a[aria-current="page"]{outline:2px solid #65f2cd}.terms-meta{display:grid;gap:.22rem;margin-block:1rem}.terms-meta span{unicode-bidi:isolate;text-align:start}main>div+div{margin-top:0}nav a:focus-visible{outline:2px solid #65f2cd}section[id]{scroll-margin-block-start:1rem}
-.legacy .locale:not(#en){display:none}.legacy .locale:not(#en):is(:target,:has(:target)){display:block}.legacy:has(.locale:not(#en):is(:target,:has(:target))) #en{display:none}.legacy:has(.locale:not(#en):is(:target,:has(:target))) .language-switch a[aria-current="page"]{outline:none}</style></head><body><header id="top"><h1>Shiftalvo – Arbeitszeiten</h1><p>Talia Logistics · 1.1.2</p></header>
+.legacy .locale:not(#en){display:none}.legacy .locale:not(#en):is(:target,:has(:target)){display:block}.legacy:has(.locale:not(#en):is(:target,:has(:target))) #en{display:none}.legacy:has(.locale:not(#en):is(:target,:has(:target))) .language-switch a[aria-current="page"]{outline:none}
+/* Talia Logistics: shared page background */
+:root{--talia-surface:#fcf8fc;--talia-lilac:#f0e2f4;--talia-mint:#eef6f1;--talia-line:#e4dbe8;--talia-canvas:radial-gradient(ellipse at 86% 20%,var(--talia-lilac) 0%,transparent 62%),linear-gradient(142deg,var(--talia-surface),var(--talia-mint))}
+[dir="rtl"]{--talia-canvas:radial-gradient(ellipse at 14% 20%,var(--talia-lilac) 0%,transparent 62%),linear-gradient(218deg,var(--talia-surface),var(--talia-mint))}
+html{background:var(--talia-surface);min-height:100%;color-scheme:light}
+body{min-height:100vh;background:var(--talia-canvas);color:#30243c;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+header{background:#ffffff80;border-bottom:1px solid var(--talia-line);color:#30243c}
+main>.locale>section{background:#fff;border:1px solid var(--talia-line);box-shadow:0 12px 30px #4e345013}
+h1,h2,h3{color:#30243c}
+a{color:#523476;text-underline-offset:.2em}
+nav a{background:#fff;border:1px solid var(--talia-line)}
+section:target,.language-switch a[aria-current="page"],nav a:focus-visible{outline-color:#8845a5}
+footer{color:#5e5166}
+</style></head><body><header id="top"><h1>Shiftalvo – Arbeitszeiten</h1><p>Talia Logistics · 1.1.2</p></header>
 <nav class="language-switch" aria-label="Sprachen"><a href="./" lang="en" hreflang="en">English</a><a href="nl.html" lang="nl" hreflang="nl">Nederlands</a><a href="ar.html" lang="ar" hreflang="ar">العربية</a><a href="de.html" lang="de" hreflang="de" aria-current="page">Deutsch</a><a href="fr.html" lang="fr" hreflang="fr">Français</a><a href="es.html" lang="es" hreflang="es">Español</a><a href="tr.html" lang="tr" hreflang="tr">Türkçe</a></nav><main>
 <div class="locale" id="de" lang="de" dir="ltr"><h2>Deutsch</h2><nav><a href="#de-privacy">Datenschutzerklärung</a><a href="#de-terms">Nutzungsbedingungen</a><a href="#de-support">Kontakt und Support</a></nav>
 <section id="de-privacy"><h2>Datenschutzerklärung</h2><article>
